@@ -1,0 +1,22 @@
+body{
+    background:darkgrey ;
+    font-family: "fantasy";
+    font-size: 17px;
+
+}
+#btn{
+    border-radius: 5px;
+    font-size: 17px;
+    background: darkslategrey;
+    align-items: center;
+}
+#studInfo{
+    width: 350px;
+    height: 120px;
+    Border-radius: 5px;
+    Border: solid black;
+    padding: 45px;
+    margin: 0px;
+    align-items: center;
+}
+
